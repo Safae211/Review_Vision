@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+*.csv
+*.xlsx
+*.json
+*.pickle
+*.pkl
+
+# AWS credentials
+*.pem
+*.key
+credentials.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Neo4j
+neo4j/data/
+neo4j/logs/
+
+# Large files
+data/raw/*.csv
+data/*.csv
+*.zip
+*.tar.gz
+
+# Keep processed visualizations
+!data/processed/*_FINAL.png
+!results/*.png
