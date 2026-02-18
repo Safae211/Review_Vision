@@ -2,7 +2,7 @@
 
 **A production-ready sentiment analysis system combining Amazon reviews, YouTube comments, and AWS image quality analysis with Neo4j graph database.**
 
-![Project Overview](data/processed/01_project_overview_FINAL.png)
+![Project Overview](visualisation/01_project_overview_FINAL.png)
 
 ---
 
@@ -36,27 +36,6 @@ Data Collection → Balancing → VADER NLP → AWS Rekognition → Neo4j Graph
 
 ---
 
-## 📁 Project Structure
-```
-reviewvision/
-├── data/
-│   ├── processed/          # Visualizations & cleaned data
-│   └── README.md          # Data documentation
-├── scripts/
-│   ├── scraping/          # YouTube comments & Amazon image scrapers
-│   ├── sentiment/         # VADER analysis
-│   ├── aws/              # Rekognition scripts  
-│   ├── neo4j/            # Graph database scripts
-│   └── visualization/    # Chart generation
-├── results/
-│   └── FINAL_VISUALS/    # 6-page analysis
-├── .gitignore
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## 🔬 Research Questions
 
 ### Q1: Platform Comparison
@@ -74,137 +53,85 @@ reviewvision/
 **Does image quality influence sentiment?**
 - ⚠️ Weak positive correlation (r=0.214, p<0.001)
 - Fashion has highest quality (21.7) AND positive rate (90.9%)
-- Food has most images (613) with strong sentiment
 
 ---
 
 ## 📈 Visualizations
 
 ### Platform Comparison
-![Platform Comparison](data/processed/02_platform_comparison_FINAL.png)
+![Platform Comparison](visualisation/02_platform_comparison_FINAL.png)
 
 ### VADER Consistency
-![VADER Analysis](data/processed/03_vader_consistency_FINAL.png)
+![VADER Analysis](visualisation/03_vader_consistency_FINAL.png)
 
 ### Image Quality Analysis
-![Image Quality](data/processed/04_image_quality_FINAL.png)
+![Image Quality](visualisation/04_image_quality_FINAL.png)
 
 ### Neo4j Graph Database
-![Neo4j Graph](data/processed/06_neo4j_graphs_FINAL.png)
-
----
-
-## 🚀 Quick Start
-```bash
-# Clone repo
-git clone https://github.com/YOUR_USERNAME/reviewvision.git
-cd reviewvision
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Configure AWS credentials
-aws configure
-
-# Run full analysis pipeline
-python scripts/run_analysis.py
-```
+![Neo4j Graph](visualisation/06_neo4j_graphs_FINAL.png)
 
 ---
 
 ## 💼 Business Applications
 
-1. **📸 Invest in product photography**  
-   Higher quality → better sentiment (esp. Food & Beauty)
-
-2. **🎯 Platform-specific strategy**  
-   Amazon buyers more positive - YouTube needs educational content
-
-3. **👗 Fashion YouTube strategy**  
-   Biggest gap (+39pp) - bridging needs influencer content
-
-4. **📱 Electronics: focus on specs**  
-   Smallest gap (+1.6pp) - performance beats visuals
+1. **📸 Invest in product photography** - Higher quality → better sentiment
+2. **🎯 Platform-specific strategy** - Amazon buyers more positive  
+3. **👗 Fashion YouTube strategy** - Biggest gap (+39pp)
+4. **📱 Electronics: focus on specs** - Smallest gap (+1.6pp)
 
 ---
 
-## 📊 Dataset Details
+## 📊 Dataset
 
-- **Amazon Reviews:** 21,026 (Kaggle datasets - balanced by category)
-- **YouTube Comments:** 21,026 (YouTube API v3 - scraped from product review videos)  
-- **Product Images:** 1,703 (Scraped from Amazon + AWS Rekognition analyzed)
-- **Categories:** Beauty, Electronics, Fashion, Food (balanced)
-- **Products:** 36 real products tracked across platforms
-
-**Data Collection Methods:**
-- Amazon reviews: Kaggle public datasets
-- YouTube comments: YouTube Data API v3 (25K comments scraped)
-- Product images: Selenium web scraping from Amazon listings
-- Image storage: AWS S3 (us-east-1)
-- Image analysis: AWS Rekognition
+- **Amazon Reviews:** 21,026 (Kaggle - balanced)
+- **YouTube Comments:** 21,026 (API scraped)  
+- **Product Images:** 1,703 (AWS Rekognition)
+- **Categories:** Beauty, Electronics, Fashion, Food
+- **Products:** 36 tracked across platforms
 
 ---
 
 ## 🏆 Technical Achievements
 
-✅ Multi-modal data integration (text + image + video)  
-✅ AWS cloud infrastructure (S3, Rekognition)  
-✅ Graph database with 1,245 nodes, 3,936 relationships  
-✅ Perfectly balanced cross-platform dataset (21K each)  
-✅ Statistical significance testing (p<0.001)  
-✅ Production-ready visualizations (6 comprehensive pages)  
-✅ Web scraping pipeline (YouTube comments + Amazon images)
+✅ Multi-modal data (text + image + video)  
+✅ AWS cloud infrastructure  
+✅ Neo4j graph database (1,245 nodes, 3,936 edges)  
+✅ Balanced dataset (21K each platform)  
+✅ Statistical significance (p<0.001)  
+✅ Production visualizations  
 
 ---
 
-## 🔧 Installation
-
-### Prerequisites
-- Python 3.9+
-- Neo4j 4.0+
-- AWS Account (for S3 & Rekognition)
-- YouTube API Key
-- Chrome/ChromeDriver (for Selenium)
-
-### Setup
+## 🚀 Quick Start
 ```bash
-# Install Python dependencies
+git clone https://github.com/Safae211/Review_Vision.git
+cd Review_Vision
+
 pip install pandas numpy scipy matplotlib seaborn
 pip install vaderSentiment boto3 neo4j selenium
-pip install google-api-python-client youtube-transcript-api
+pip install google-api-python-client
 
-# Configure AWS
 aws configure
-
-# Start Neo4j
 neo4j start
 ```
-
----
-
-## 📝 License
-
-MIT License
 
 ---
 
 ## 👤 Author
 
 **Safae Ouâllal**  
-Data Scientist | Multi-Modal Analytics Specialist  
+Data Scientist | Multi-Modal Analytics  
 
 💼 [LinkedIn](https://www.linkedin.com/in/safae-ouâllal-795431298)  
-⭐ [GitHub](https://github.com/YOUR_USERNAME)
 
 ---
 
 ## 🙏 Acknowledgments
 
-- **Kaggle** for Amazon review datasets (142K reviews)
-- **YouTube Data API** for comment extraction (25K comments)
-- **AWS** for S3 storage and Rekognition image analysis (1,703 images)
-- **Neo4j** for graph database capabilities
-- **VADER** sentiment analysis library
+- Kaggle for datasets
+- YouTube Data API  
+- AWS Rekognition
+- Neo4j
 
 ---
 
